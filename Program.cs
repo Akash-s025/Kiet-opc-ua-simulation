@@ -145,7 +145,7 @@ try
             Console.WriteLine("DATA CHANGE NOTIFICATION");
             Console.WriteLine("------------------------");
 
-            Console.WriteLine($"NodeId: {nodeId}");
+            //Console.WriteLine($"NodeId: {nodeId}");
             Console.WriteLine($"Value: {change.Value}");
             Console.WriteLine($"Time: {DateTime.Now}");
         }

@@ -62,3 +62,4 @@ D:\Test-OPC-UA\OPCUA_Simple_Demo\obj\Debug\net11.0\refint\OPCUA_Simple_Demo.dll
 D:\Test-OPC-UA\OPCUA_Simple_Demo\obj\Debug\net11.0\OPCUA_Simple_Demo.pdb
 D:\Test-OPC-UA\OPCUA_Simple_Demo\obj\Debug\net11.0\OPCUA_Simple_Demo.genruntimeconfig.cache
 D:\Test-OPC-UA\OPCUA_Simple_Demo\obj\Debug\net11.0\ref\OPCUA_Simple_Demo.dll
+D:\Test-OPC-UA\OPCUA_Simple_Demo\obj\Debug\net11.0\OPCUA_Simple_Demo.sourcelink.json
